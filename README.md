@@ -31,4 +31,12 @@ We help organizations with:
 
 Have a workflow to simplify or an application to build?
 
-[Discuss your project](https://theconsultingproject.com/#contact) · [Connect on LinkedIn](https://www.linkedin.com/in/stephenbaughn)
+[Discuss your project](https://theconsultingproject.com/#contact) · [Background & experience](https://stephenbaughn.com) · [Connect on LinkedIn](https://www.linkedin.com/in/stephenbaughn)
+
+## Other ventures
+
+[Space Coast Web Solutions](https://spacecoastwebsolutions.com), a DBA of The Consulting Project, LLC, provides web design, hosting, and local SEO for small businesses across Brevard County, Florida.
+
+## Beyond work
+
+I share family travel, national parks, and road trips at [The Baughn Diggity Adventures](https://thebaughndiggityadventures.com).
