@@ -20,6 +20,12 @@ A federal opportunity discovery and capture application in development for small
 
 [Join the BidEasier waitlist](https://bideasier.com) · [Founder case study](https://github.com/The-Consulting-Project/bideasier/blob/main/CASE-STUDY.md)
 
+## Client delivery
+
+**Brevard Ballet:** a public website and custom studio-management portal connecting program discovery with enrollment and studio operations.
+
+[Read the client case study](https://github.com/The-Consulting-Project/client-delivery/blob/main/BREVARD-BALLET.md) · [Visit Brevard Ballet](https://brevardballet.com)
+
 ## Work with The Consulting Project
 
 We help organizations with:
