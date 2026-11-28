@@ -10,7 +10,7 @@ I help organizations turn complex workflows into useful software through applica
 
 Supplemental study guides and practice for Florida students in grades 5–12, with course notes, practice assessments, and answer explanations. Parents and guardians can explore the catalog to find materials for their students.
 
-[Explore FL Study Guide](https://flstudyguide.com) · [Browse the course catalog](https://flstudyguide.com/catalog)
+[Explore FL Study Guide](https://flstudyguide.com) · [Browse the course catalog](https://flstudyguide.com/catalog) · [Founder case study](https://github.com/The-Consulting-Project/flstudyguide/blob/main/CASE-STUDY.md)
 
 ### BidEasier
 
@@ -18,7 +18,7 @@ A federal opportunity discovery and capture application in development for small
 
 **Currently preparing for launch.**
 
-[Join the BidEasier waitlist](https://bideasier.com)
+[Join the BidEasier waitlist](https://bideasier.com) · [Founder case study](https://github.com/The-Consulting-Project/bideasier/blob/main/CASE-STUDY.md)
 
 ## Work with The Consulting Project
 
@@ -28,6 +28,9 @@ We help organizations with:
 - AI automation and systems integration
 - Data analytics and reporting
 - IT consulting and federal opportunity sourcing
+- Managed security: MFA rollout readiness, account lifecycle, and privileged-access reviews
+
+[See our managed-security demonstration](https://github.com/The-Consulting-Project/managed-security), using fictional accounts and recorded dry-run, approval, and before/after evidence.
 
 Have a workflow to simplify or an application to build?
 
