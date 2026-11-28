@@ -14,7 +14,7 @@ Supplemental study guides and practice for Florida students in grades 5–12, wi
 
 ### BidEasier
 
-A government contracting intelligence platform in development for small businesses and federal business development teams. We're bringing together opportunity discovery, relationship management, market intelligence, and AI-assisted proposal drafting.
+A federal opportunity discovery and capture application in development for small businesses and consultants. The first release focuses on discovery, pipeline tracking, contacts, and documents. AI features are planned for later.
 
 **Currently preparing for launch.**
 
